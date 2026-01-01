@@ -1,77 +1,60 @@
-**Title:
-Weather Bot (Python)**
+# 🌦️ CLI Weather Bot
 
-**Description:**
-This is a Python-based console application that fetches real-time weather information for a given city using the OpenWeatherMap API.
-The bot interacts with users via text input and displays weather details in a clean, readable format with a typing-style animation.
+A interactive command-line chatbot built with Python that fetches real-time weather data for any city in the world using the OpenWeatherMap API.
 
-**Features:**
+![Python](https://img.shields.io/badge/Python-3.6%2B-blue?style=for-the-badge&logo=python&logoColor=white)
+![API](https://img.shields.io/badge/API-OpenWeatherMap-orange?style=for-the-badge)
 
-1. Fetches live weather data for any city
+## 📖 Overview
 
-2. Shows temperature, feels-like temperature, humidity, wind speed, and weather condition
+This project implements a lightweight chatbot (`weather_bot.py`) that runs in your terminal. It features a retro "typing animation" effect and provides detailed weather metrics including temperature, "feels like" temp, humidity, wind speed, and general conditions.
 
-3. Uses a typing animation to improve command-line interaction
+## ✨ Features
 
-4. Handles invalid city names and network or API errors gracefully
+* **Real-time Weather:** Fetches live data via OpenWeatherMap.
+* **Interactive CLI:** Simple command-line interface.
+* **Typing Animation:** Mimics a real bot typing out the response.
+* **Detailed Metrics:** Returns Temperature (°C), Humidity, Wind Speed, and Conditions.
+* **Error Handling:** Gracefully handles invalid city names or connection errors.
 
-5. Simple and beginner-friendly command-line interface
+## 🛠️ Prerequisites
 
-Tech Stack : Python
+Before you begin, ensure you have met the following requirements:
+* Python 3.x installed on your machine.
+* An active internet connection.
+* An API Key from [OpenWeatherMap](https://openweathermap.org/api) (Free tier is sufficient).
 
-1. Requests library
+## 📦 Installation
 
-2. OpenWeatherMap API
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/your-username/weather-bot.git](https://github.com/your-username/weather-bot.git)
+    cd weather-bot
+    ```
 
-3. JSON data handling
+2.  **Install dependencies:**
+    This project uses the `requests` library.
+    ```bash
+    pip install requests
+    ```
 
-4. Command-line interface
+## ⚙️ Configuration
 
-**How to Run:**
+To make the bot work, you need to add your API Key.
 
-Step 1: Clone the repository
-Download the project from GitHub to your local system using git and move into the project directory.
+1.  Open `weather_bot.py`.
+2.  Locate the following line:
+    ```python
+    API_KEY = "YOUR_API_KEY_HERE"
+    ```
+3.  Replace `"YOUR_API_KEY_HERE"` with your actual OpenWeatherMap API key.
 
-Step 2: Install dependencies
-Install the required Python dependency (requests) using pip before running the program.
+> **Note:** It is best practice not to commit your actual API key to public repositories. For production use, consider using environment variables.
 
-Step 3: Set up the API key
-This project uses the OpenWeatherMap API, which requires an API key.
+## 🚀 Usage
 
-Create a free account on the OpenWeatherMap website and generate an API key.
-Store this API key as an environment variable named WEATHER_API_KEY on your system.
+Run the bot using Python:
 
-On Windows, set the environment variable using PowerShell and restart the terminal.
-On macOS or Linux, export the environment variable in the terminal session.
+```bash
+python weather_bot.pylopment, focusing on API integration and clean CLI design.
 
-Step 4: Run the application
-Execute the Python script from the terminal to start the Weather Bot.
-
-**Usage Example:**
-
-After launching the bot, type:
-weather kolkata
-
-The bot will respond with the current weather information for Kolkata.
-
-To exit the program, type:
-bye
-
-API Key Note:
-
-For security reasons, the API key is not hardcoded in the source code.
-It is read from an environment variable instead, making the project safe to share publicly on GitHub and aligned with real-world development practices.
-
-**Learning Outcome:**
-
-1. This project helped me learn:
-
-2. How to integrate external APIs in Python
-
-3. How to work with JSON responses
-
-4. How to handle user input and errors effectively
-
-5. How to use environment variables for sensitive data
-
-6. How to build interactive command-line applications
